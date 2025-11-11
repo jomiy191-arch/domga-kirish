@@ -1,0 +1,192 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  color: #111827;
+  background: url("../images/download.jpg") center/cover no-repeat fixed;
+  position: relative;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(5px);
+  z-index: -1;
+}
+
+/* HEADER QISMI */
+.hero {
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.hero .title {
+  font-size: 42px;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  position: relative;
+  display: inline-block;
+}
+
+.hero .title::before,
+.hero .title::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 3px;
+  background: #1e3a8a;
+  transform: translateY(-50%);
+}
+
+.hero .title::before {
+  left: -80px;
+}
+
+.hero .title::after {
+  right: -80px;
+}
+
+/* CONTAINER */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 30px;
+  padding: 0 40px 60px;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #3b82f6, #10b981, #facc15);
+  transition: 0.4s;
+}
+
+.card:hover::before {
+  left: 0;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.box {
+  font-size: 22px;
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+h2 {
+  color: #059669;
+  font-weight: 700;
+}
+
+/* BUTTONS */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  font-weight: 600;
+}
+
+.number {
+  background: #f3f4f6;
+  color: #111827;
+  font-size: 18px;
+  padding: 8px 18px;
+}
+
+.qosh {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: #fff;
+  font-size: 18px;
+  padding: 8px 14px;
+}
+.qosh:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+.ayir {
+  background: linear-gradient(135deg, #ef4444, #f87171);
+  color: #fff;
+  font-size: 18px;
+  padding: 8px 14px;
+}
+.ayir:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(239, 68, 68, 0.3);
+}
+
+.ochirish {
+  background: #e5e7eb;
+  color: #374151;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+.ochirish:hover {
+  background: #d1d5db;
+}
+
+.savatcha {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  padding: 10px;
+  width: 100%;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.savatcha i {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+.savatcha:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(16, 185, 129, 0.3);
+}
+.savatcha:hover i {
+  transform: rotate(-10deg) scale(1.2);
+}
